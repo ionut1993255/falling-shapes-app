@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="icon.ico">
+    <link rel="stylesheet" href="style.css"/>
+    <title>Falling Shapes App</title>
+</head>
+<body>
+<div id="ui">
+    <div class="info">
+        <div class="field">NUMBER OF CURRENT SHAPES: <span id="shapeCount">0</span></div>
+        <div class="field">SURFACE AREA OCCUPIED BY SHAPES: <span id="area">0</span></div>
+    </div>
+</div>
+
+<div id="controls">
+    <div class="control-box">
+        <div class="label">NUMBER OF SHAPES PER SECOND</div>
+        <div class="buttons">
+            <button id="spawnMinus">-</button>
+            <button id="spawnPlus">+</button>
+            <span id="spawnValue">1.0</span>
+        </div>
+    </div>
+
+    <div class="control-box">
+        <div class="label">GRAVITY VALUE</div>
+        <div class="buttons">
+            <button id="gravityMinus">-</button>
+            <button id="gravityPlus">+</button>
+            <span id="gravityValue">1</span>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pixi.js/7.2.4/pixi.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
